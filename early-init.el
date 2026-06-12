@@ -15,3 +15,6 @@
 
 (ido-mode 1)
 (ido-everywhere 1)
+
+(setq-default indent-tabs-mode nil)
+(setq-default c-basic-offset 4)
