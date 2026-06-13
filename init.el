@@ -18,8 +18,8 @@
 ;; Configure use-package
 (use-package use-package
   :custom
-  (use-package-verbose t))
-  ;;(use-package-always-ensure t)  ; :ensure t by default
+  (use-package-verbose t)
+  (use-package-always-ensure t))  ; :ensure t by default
   ;;(use-package-always-defer nil) ; :defer t by default
   ;;(use-package-expand-minimally t)
   ;;(use-package-enable-imenu-support t))
@@ -84,3 +84,15 @@
 (require 'utils)
 
 (provide 'init)
+(custom-set-variables
+ ;; custom-set-variables was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(package-selected-packages nil))
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ )
