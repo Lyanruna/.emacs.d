@@ -17,4 +17,7 @@
 (ido-everywhere 1)
 
 (setq-default indent-tabs-mode nil)
-(setq-default c-basic-offset 4)
+(setq-default c-basic-offset 4
+              c-default-style '((java-mode . "java")
+                                (awk-mode . "awk")
+                                (other . "bsd")))
