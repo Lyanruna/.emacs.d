@@ -3,6 +3,26 @@
 
 (add-to-list 'load-path "~/.emacs.d/lisp")
 
+;; Set the default language environment to UTF-8
+(set-language-environment "UTF-8")
+
+;; Prefer UTF-8 for all file operations and buffers
+(prefer-coding-system 'utf-8)
+(set-default-coding-systems 'utf-8)
+(set-buffer-file-coding-system 'utf-8)
+(set-terminal-coding-system 'utf-8)
+(set-keyboard-coding-system 'utf-8)
+(set-selection-coding-system 'utf-8)
+(setq locale-coding-system 'utf-8)
+(setq default-file-name-coding-system 'utf-8)
+(setq-default buffer-file-coding-system 'utf-8)
+
+(setq default-process-coding-system '(utf-8 . utf-8))
+
+;; Configure clipboard selection coding based on the OS
+(set-selection-coding-system 
+ (if (eq system-type 'windows-nt) 'utf-16-le 'utf-8))
+
 ;;; use-package
 ;; Install use-package if not installed
 (eval-and-compile
