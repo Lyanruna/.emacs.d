@@ -1,5 +1,4 @@
 (defun toggle-transparency ()
-  "Crave for transparency!"
   (interactive)
   (let ((alpha (frame-parameter nil 'alpha)))
     (set-frame-parameter
@@ -11,4 +10,4 @@
               100)
          '(85 . 50) '(100 . 100)))))
 
-(provide 'utils)
+(provide 'utils/utils)

@@ -2,3 +2,8 @@
 /var/
 /etc/
 /ido.last
+/.cache/
+/history
+/projectile-bookmarks.eld
+/straight/
+/transient/
