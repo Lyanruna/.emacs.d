@@ -8,6 +8,6 @@
                     ;; Also handle undocumented (<active> <inactive>) form.
                     ((numberp (cadr alpha)) (cadr alpha)))
               100)
-         '(85 . 50) '(100 . 100)))))
+         '(70 . 50) '(100 . 100)))))
 
 (provide 'utils/utils)

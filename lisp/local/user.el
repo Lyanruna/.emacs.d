@@ -2,7 +2,8 @@
  ring-bell-function 'ignore
  create-lockfiles nil ; disable lockfiles
  make-backup-files nil ; disable backup files
- auto-save-list-file-prefix nil) ; disable auto-save
+ auto-save-default nil ; disable auto-save
+ auto-save-list-file-prefix nil)
 
 (setq display-line-numbers-type 'relative)
 

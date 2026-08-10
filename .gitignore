@@ -1,9 +1,3 @@
-/elpa/
-/var/
 /etc/
-/ido.last
-/.cache/
-/history
-/projectile-bookmarks.eld
+/var/
 /straight/
-/transient/
