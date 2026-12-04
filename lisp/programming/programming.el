@@ -14,4 +14,12 @@
   ("C-\""        . mc/skip-to-next-like-this)
   ("C-:"         . mc/skip-to-previous-like-this))
 
+;(use-package flycheck
+;  :hook
+;  (after-init . global-flycheck-mode)
+;  ;(after-init . global-flycheck-annotate-mode)
+;
+;  :config
+;  (global-flycheck-lsp-mode))
+
 (provide 'programming/programming)

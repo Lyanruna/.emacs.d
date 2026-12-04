@@ -5,7 +5,7 @@
   ;(corfu-quit-at-boundary nil)   ;; Never quit at completion boundary
   ;(corfu-quit-no-match nil)      ;; Never quit, even if there is no match
   (corfu-preview-current nil)    ;; Disable current candidate preview
-  (corfu-preselect 'fisrt)
+  (corfu-preselect 'first)
   ;(corfu-on-exact-match 'insert) ;; Configure handling of exact matches
 
   ;; Enable auto completion, configure delay, trigger and quitting

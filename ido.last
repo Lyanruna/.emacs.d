@@ -1,0 +1,33 @@
+;;; -*- coding: utf-8 -*-
+
+;; ----- ido-last-directory-list -----
+(
+ ("d:/Lyanruna/Dev/" . "lelelele/")
+ ("d:/" . "Lyanruna/")
+)
+
+;; ----- ido-work-directory-list -----
+(
+ "d:/Lyanruna/Dev/lelelele/"
+)
+
+;; ----- ido-work-file-list -----
+(
+ 
+)
+
+;; ----- ido-dir-file-cache -----
+(
+ ("d:/Lyanruna/Dev/lelelele/" (27268 60881 0 0) "main.exe" "main.cpp" "../" "./")
+
+ ("d:/Lyanruna/Dev/" (27344 46962 0 0) "zust/" "zig-test/" "test/" "temp" "rust-learn/" "rpg/" "rasbet/" "luph/" "liph/" "lelelele/" "jc/" "game-ideas" "flika/" "eterinth/" "csat-procol/" "crawl/" "Cataclysm-DDA/" "bm/" "auto_complition.lua" "../" "./")
+
+ ("d:/Lyanruna/" (27330 22049 0 0) "폰트/" "편집 소스/" "편집/" "임시/" "음악/" "영상/" "소설/" "사진/" "블렌더/" "메모장/" "마크/" "다빈치 리졸브 단축키/" "녹화/" "게임 구상/" "게임/" "temp/" "My Project/" "My/" "Dev/" "......기가 차드, 거기 있어.mhtml" "../" "./")
+
+ ("c:/Users/" (26668 26442 0 0) "Public/" "POWERUSER/" "desktop.ini" "Default User/" "Default/" "All Users/" "../" "./")
+
+ ("c:/Users/POWERUSER/" (27354 9320 0 0) "시작 메뉴/" "~/" "Zomboid/" "Videos/" "vcpkg/" "Untitled" "Templates/" "source/" "SendTo/" "Searches/" "scoop/" "Saved Games/" "Recent/" "PrintHood/" "Pictures/" "OneDrive/" "ntuser.ini" "NTUSER.DAT{53b39e88-18c4-11ea-a811-000d3aa4692b}.TMContainer00000000000000000002.regtrans-ms" "NTUSER.DAT{53b39e88-18c4-11ea-a811-000d3aa4692b}.TMContainer00000000000000000001.regtrans-ms" "NTUSER.DAT{53b39e88-18c4-11ea-a811-000d3aa4692b}.TM.blf" "ntuser.dat.LOG2" "ntuser.dat.LOG1" "NTUSER.DAT" "NetHood/" "My Documents/" "Music/" "Local Settings/" "Links/" "Favorites/" "ELibrary/" "eclipse-workspace/" "eclipse/" "Downloads/" "Documents/" "dev/" "Desktop/" "curseforge/" "Cookies/" "Contacts/" "BrawlhallaReplays/" "Application Data/" "AppData/" "ansel/" "3D Objects/" ".wezterm.lua" ".webclipse/" ".vscode-shared/" ".vscode/" ".viminfo" ".vim/" ".thumbnails/" ".templateengine/" ".rustup/" ".QtWebEngineProcess/" ".p2/" ".Origin/" ".omnisharp/" ".ollama/" ".nuget/" ".node_repl_history" ".msal/" ".minttyrc" ".matplotlib/" ".m2/" ".lunarclient/" ".local/" ".lesshst" ".lemminx/" ".jdks/" ".javacpp/" ".jabba/" ".gradle/" ".glzr/" ".gitconfig" ".eclipse/" ".e4mc_cache/" ".dotnet/" ".djl.ai/" ".dbus-keyrings/" ".ctsystem" ".copilot/" ".config/" ".codetogether/" ".cargo/" ".cache/" ".bash_history" ".android/" ".Albion Online Launcher/" "../" "./")
+)
+
+;; ----- ido-unc-hosts-cache -----
+t

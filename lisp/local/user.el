@@ -12,13 +12,16 @@
 (scroll-bar-mode 0)
 (global-display-line-numbers-mode 1)
 
-(add-to-list 'default-frame-alist `(font . "Iosevka-20"))
+;(add-to-list 'default-frame-alist '(font . "Iosevka-20"))
+(add-to-list 'default-frame-alist '(font . "Iosevka NFM-20"))
 
 (setq-default indent-tabs-mode nil)
 (setq-default c-basic-offset 4
               c-default-style '((java-mode . "java")
                                 (awk-mode . "awk")
                                 (other . "bsd")))
+
+(global-set-key (kbd "C-c C-SPC") #'completion-at-point)
 
 ;; Set the default language environment to UTF-8
 (set-language-environment "UTF-8")

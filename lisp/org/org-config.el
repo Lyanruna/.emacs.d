@@ -1,5 +1,6 @@
 (use-package org
-  :hook (org-mode . org-indent-mode)
+  :hook ((org-mode . org-indent-mode)
+         (org-mode . visual-line-mode))
   :custom
   (org-pretty-entities t)
   (org-hide-emphasis-markers t))
